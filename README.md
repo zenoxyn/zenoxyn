@@ -97,7 +97,7 @@ More projects are documented on [my portfolio](https://novandaega.cv/) and in [m
 ## GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zenoxyn&amp;show_icons=true&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;theme=dark" alt="zenoxyn's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zenoxyn&amp;show_icons=true&amp;hide_border=true&amp;count_private=true&amp;theme=dark" alt="zenoxyn's GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zenoxyn&amp;layout=compact&amp;hide_border=true&amp;langs_count=8&amp;theme=dark" alt="zenoxyn's top languages" />
 </p>
 
