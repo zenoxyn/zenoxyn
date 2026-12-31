@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 34" width="1200" height="34" role="img" aria-label="Section divider">
+  <defs>
+    <style>
+      .bg   { fill: #FAF6EE; }
+      .rule { stroke: #E2DACA; }
+      .acc  { fill: #A15C00; }
+      .acc2 { fill: #0B6A85; }
+      @media (prefers-color-scheme: dark) {
+        .bg   { fill: #0A0F1C; }
+        .rule { stroke: #1F2A40; }
+        .acc  { fill: #FFB000; }
+        .acc2 { fill: #5EC8F2; }
+      }
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="34" opacity="0"/>
+  <line class="rule" x1="0" y1="17" x2="516" y2="17"/>
+  <line class="rule" x1="684" y1="17" x2="1200" y2="17"/>
+  <g transform="translate(600,17)">
+    <rect class="acc"  x="-34" y="-6" width="12" height="12" rx="2">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" begin="0s"    repeatCount="indefinite"/>
+    </rect>
+    <rect class="acc2" x="-6"  y="-6" width="12" height="12" rx="2">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" begin="0.4s"  repeatCount="indefinite"/>
+    </rect>
+    <rect class="acc"  x="22"  y="-6" width="12" height="12" rx="2">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" begin="0.8s"  repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

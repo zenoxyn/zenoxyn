@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 78" width="1200" height="78" role="img" aria-label="Footer">
+  <defs>
+    <style>
+      .bg   { fill: #FAF6EE; }
+      .rule { stroke: #E2DACA; }
+      .acc  { fill: #A15C00; }
+      .acc2 { fill: #0B6A85; }
+      .text { fill: #5A6A87; }
+      @media (prefers-color-scheme: dark) {
+        .bg   { fill: #0A0F1C; }
+        .rule { stroke: #1F2A40; }
+        .acc  { fill: #FFB000; }
+        .acc2 { fill: #5EC8F2; }
+        .text { fill: #8496B4; }
+      }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+      @keyframes slide {
+        0%,100% { transform: translateX(0); }
+        50%     { transform: translateX(8px); }
+      }
+      .arrow { animation: slide 2.6s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="78" opacity="0"/>
+  <line class="rule" x1="64" y1="8" x2="1136" y2="8"/>
+
+  <g class="mono text" font-size="13" letter-spacing="1.6">
+    <text x="64" y="46">BUILT WITH PLAIN MARKDOWN <tspan class="acc">+</tspan> SVG <tspan class="acc">+</tspan> GITHUB ACTIONS</text>
+    <text x="1136" y="46" text-anchor="end">THANKS FOR STOPPING BY</text>
+  </g>
+
+  <g class="arrow">
+    <path class="acc" d="M572 61 h44" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <path class="acc" d="M608 55 l8 6 -8 6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+</svg>

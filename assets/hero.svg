@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="hTitle hDesc">
+  <title id="hTitle">Novanda Ega Arenta</title>
+  <desc id="hDesc">Informatics Engineering student at Universitas Negeri Surabaya. Focus areas: Machine Learning, Systems and Data Analysis, AI-Assisted Software Development.</desc>
+
+  <defs>
+    <style>
+      .bg    { fill: #FAF6EE; }
+      .rule  { stroke: #E2DACA; }
+      .grid  { fill: #D9CFBB; }
+      .text  { fill: #121A2B; }
+      .muted { fill: #5A6A87; }
+      .acc   { fill: #A15C00; }
+      .acc2  { fill: #0B6A85; }
+      .trace { stroke: #A15C00; }
+      .trace2{ stroke: #0B6A85; }
+      .dot   { fill: #A15C00; }
+
+      @media (prefers-color-scheme: dark) {
+        .bg    { fill: #0A0F1C; }
+        .rule  { stroke: #1F2A40; }
+        .grid  { fill: #1C2740; }
+        .text  { fill: #EAF0FA; }
+        .muted { fill: #8496B4; }
+        .acc   { fill: #FFB000; }
+        .acc2  { fill: #5EC8F2; }
+        .trace { stroke: #FFB000; }
+        .trace2{ stroke: #5EC8F2; }
+        .dot   { fill: #FFB000; }
+      }
+
+      .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+
+      @keyframes draw {
+        0%   { stroke-dashoffset: 1400; opacity: 1; }
+        38%  { stroke-dashoffset: 0;    opacity: 1; }
+        88%  { stroke-dashoffset: 0;    opacity: 1; }
+        100% { stroke-dashoffset: 0;    opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50%      { opacity: 0.25; transform: scale(0.8); }
+      }
+      @keyframes drift {
+        0%   { transform: translateX(0); }
+        100% { transform: translateX(-24px); }
+      }
+
+      .wave  { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 7s ease-in-out infinite; }
+      .wave2 { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 7s ease-in-out 0.5s infinite; }
+      .live  { animation: pulse 2.4s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+      .ticks { animation: drift 12s linear infinite; }
+    </style>
+
+    <clipPath id="frame"><rect width="1200" height="400" rx="20"/></clipPath>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle class="grid" cx="2" cy="2" r="1.1"/>
+    </pattern>
+    <linearGradient id="vignette" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect class="bg" width="1200" height="400"/>
+    <rect fill="url(#dots)" width="1200" height="400" opacity="0.85"/>
+    <rect fill="url(#vignette)" width="1200" height="400"/>
+    <rect class="rule" x="0.5" y="0.5" width="1199" height="399" rx="20" fill="none"/>
+  </g>
+
+  <!-- ── instrument panel ─────────────────────────────── -->
+  <g transform="translate(690, 96)">
+    <clipPath id="panel"><rect width="446" height="208" rx="12"/></clipPath>
+    <g clip-path="url(#panel)">
+      <g class="ticks">
+        <line class="rule" x1="24" y1="26" x2="520" y2="26"/>
+        <line class="rule" x1="24" y1="104" x2="520" y2="104"/>
+        <line class="rule" x1="24" y1="182" x2="520" y2="182"/>
+      </g>
+      <path class="trace wave" fill="none" stroke-width="2.4" stroke-linecap="round"
+            d="M24,104 C52,48 80,48 108,104 S164,160 192,104 S248,48 276,104 S332,160 360,104 S416,48 444,104"/>
+      <path class="trace2 wave2" fill="none" stroke-width="1.4" stroke-linecap="round" opacity="0.55"
+            d="M24,104 C60,150 96,150 132,104 S204,58 240,104 S312,150 348,104 S420,58 456,104"/>
+      <circle class="dot" r="4">
+        <animateMotion dur="7s" repeatCount="indefinite"
+          path="M24,104 C52,48 80,48 108,104 S164,160 192,104 S248,48 276,104 S332,160 360,104 S416,48 444,104"/>
+      </circle>
+    </g>
+    <rect class="rule" x="0.5" y="0.5" width="445" height="207" rx="12" fill="none"/>
+  </g>
+
+  <!-- ── identity ─────────────────────────────────────── -->
+  <g class="sans">
+    <circle class="acc live" cx="70" cy="76" r="5"/>
+    <text class="mono acc" x="88" y="81" font-size="13" font-weight="600" letter-spacing="2.4">OPEN TO COLLABORATION</text>
+
+    <text class="text" x="64" y="168" font-size="56" font-weight="700" letter-spacing="-1.4">Novanda Ega Arenta</text>
+
+    <!-- typing line: three phrases, 9s loop -->
+    <g class="mono acc" font-size="25" font-weight="600">
+      <g>
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.30;0.33;1" dur="9s" repeatCount="indefinite"/>
+        <clipPath id="c1"><rect x="64" y="196" width="0" height="40">
+          <animate attributeName="width" values="0;258;258" keyTimes="0;0.14;1" dur="9s" repeatCount="indefinite"/>
+        </rect></clipPath>
+        <text x="64" y="226" textLength="250" lengthAdjust="spacing" clip-path="url(#c1)">Machine Learning</text>
+        <rect class="acc" x="64" y="204" width="11" height="25">
+          <animate attributeName="x" values="64;322;322" keyTimes="0;0.14;1" dur="9s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.36;0.63;0.66;1" dur="9s" repeatCount="indefinite"/>
+        <clipPath id="c2"><rect x="64" y="196" width="0" height="40">
+          <animate attributeName="width" values="0;0;367;367" keyTimes="0;0.33;0.47;1" dur="9s" repeatCount="indefinite"/>
+        </rect></clipPath>
+        <text x="64" y="226" textLength="359" lengthAdjust="spacing" clip-path="url(#c2)">Systems &amp; Data Analysis</text>
+        <rect class="acc" x="64" y="204" width="11" height="25">
+          <animate attributeName="x" values="64;64;431;431" keyTimes="0;0.33;0.47;1" dur="9s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+      <g>
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.69;0.97;1" dur="9s" repeatCount="indefinite"/>
+        <clipPath id="c3"><rect x="64" y="196" width="0" height="40">
+          <animate attributeName="width" values="0;0;492;492" keyTimes="0;0.66;0.80;1" dur="9s" repeatCount="indefinite"/>
+        </rect></clipPath>
+        <text x="64" y="226" textLength="484" lengthAdjust="spacing" clip-path="url(#c3)">AI-Assisted Software Development</text>
+        <rect class="acc" x="64" y="204" width="11" height="25">
+          <animate attributeName="x" values="64;64;556;556" keyTimes="0;0.66;0.80;1" dur="9s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+
+    <line class="rule" x1="64" y1="262" x2="620" y2="262"/>
+    <text class="muted" x="64" y="298" font-size="19">Informatics Engineering <tspan class="acc2">·</tspan> Universitas Negeri Surabaya</text>
+    <text class="mono muted" x="64" y="336" font-size="13" letter-spacing="1.2">SURABAYA, INDONESIA  //  novandaega.cv</text>
+  </g>
+</svg>
